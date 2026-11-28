@@ -5,6 +5,7 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-3DA639.svg)](LICENSE)
+[![npm](https://img.shields.io/npm/v/dsh-storyboard-forge?color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/dsh-storyboard-forge)
 [![CI](https://img.shields.io/github/actions/workflow/status/jlnkx5200-beep/dsh-storyboard-forge/ci.yml?branch=main&label=ci)](../../actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-41%20%2B%2050-2ea043.svg)](#工程门禁)
 [![Remotion](https://img.shields.io/badge/renderer-Remotion%204.0-0B84F3.svg)](https://www.remotion.dev/)
@@ -125,6 +126,14 @@ node remotion/scripts/render.mjs <planPath> out/clip.mp4
 ```
 
 ### 第 2 步 —— 装进 DeepSeek Harness
+
+从 npm 安装（自带编译好的 `lib/`，无需本地构建）：
+
+```bash
+dsh plugin add dsh-storyboard-forge --profile <PROFILE>
+```
+
+需要改渲染器或本地开发时，再走克隆 + 构建：
 
 ```bash
 git clone https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git \

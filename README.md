@@ -5,6 +5,7 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-3DA639.svg)](LICENSE)
+[![npm](https://img.shields.io/npm/v/dsh-storyboard-forge?color=cb3837&logo=npm&logoColor=white)](https://www.npmjs.com/package/dsh-storyboard-forge)
 [![CI](https://img.shields.io/github/actions/workflow/status/jlnkx5200-beep/dsh-storyboard-forge/ci.yml?branch=main&label=ci)](../../actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-41%20%2B%2050-2ea043.svg)](#engineering-gates)
 [![Remotion](https://img.shields.io/badge/renderer-Remotion%204.0-0B84F3.svg)](https://www.remotion.dev/)
@@ -136,6 +137,14 @@ node remotion/scripts/render.mjs <planPath> out/clip.mp4
 ```
 
 ### Step 2 — Install the plugin into DeepSeek Harness
+
+From npm (prebuilt `lib/`, nothing to compile):
+
+```bash
+dsh plugin add dsh-storyboard-forge --profile <PROFILE>
+```
+
+For development, or to hack on the renderer, clone and build instead:
 
 ```bash
 git clone https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git \

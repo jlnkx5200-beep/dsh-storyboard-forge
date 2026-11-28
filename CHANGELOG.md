@@ -8,6 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 First public release: a style-agnostic AI video pipeline for DeepSeek Harness.
 
+### Distribution
+
+- Published to npm as [`dsh-storyboard-forge`](https://www.npmjs.com/package/dsh-storyboard-forge)
+  (`0.1.0`, MIT, 135 files, ~1.0 MB packed). The tarball ships the prebuilt bundle
+  (`lib/index.js` + `lib/client.js`), so `dsh plugin add dsh-storyboard-forge --profile <name>`
+  installs without a DSH checkout or a local build. The same tarball is attached to the
+  `v0.1.0` GitHub Release for offline installs.
+
 ### Highlights
 
 - **One deterministic stage, many styles.** The render kernel exposes only four
