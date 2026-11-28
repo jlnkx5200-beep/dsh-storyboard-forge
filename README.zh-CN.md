@@ -5,19 +5,19 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-3DA639.svg)](LICENSE)
-[![CI](https://img.shields.io/github/actions/workflow/status/jlnkx5200-beep/dsh-video-forge/ci.yml?branch=main&label=ci)](../../actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/jlnkx5200-beep/dsh-storyboard-forge/ci.yml?branch=main&label=ci)](../../actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-41%20%2B%2050-2ea043.svg)](#工程门禁)
 [![Remotion](https://img.shields.io/badge/renderer-Remotion%204.0-0B84F3.svg)](https://www.remotion.dev/)
 [![Three.js](https://img.shields.io/badge/stage-Three.js%200.180-000000.svg)](https://threejs.org/)
 [![DSH Plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-4D6BFE.svg)](docs/architecture.md)
 
-[![墨卷山河 · Ink Scroll —— 由 Video Forge 端到端渲染的 15 秒成片](docs/media/hero-oriental-ink.webp)](https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4)
+[![墨卷山河 · Ink Scroll —— 由 Video Forge 端到端渲染的 15 秒成片](docs/media/hero-oriental-ink.webp)](https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4)
 
 <p align="center">
-  <a href="https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><img src="docs/media/hero-oriental-ink-poster.png" width="880" alt="墨卷山河 —— 15 秒东方水墨开篇" /></a>
+  <a href="https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><img src="docs/media/hero-oriental-ink-poster.png" width="880" alt="墨卷山河 —— 15 秒东方水墨开篇" /></a>
   <br /><sub><b>墨卷山河 · Ink Scroll</b> —— 15 秒 · 1920×1080 · 30fps。一份分镜、三个镜头、<b>总 API 成本 &lt; ¥5</b>：
   Seedream 静帧 + ComfyUI 真实深度图，一段 MiniMax H3 2K 重绘，三段确定性 Three.js 运镜。
-  <a href="https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><b>▶ 观看 1080p 原片</b></a> ·
+  <a href="https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><b>▶ 观看 1080p 原片</b></a> ·
   <a href="docs/media/hero-oriental-ink-poster.png">封面帧</a></sub>
 </p>
 
@@ -108,8 +108,8 @@ API Key、也不做 Provider 调度。跨边界的只有一份 `RenderPlan`。�
 `RenderPlan` → 渲染」全程。
 
 ```bash
-git clone https://github.com/jlnkx5200-beep/dsh-video-forge.git
-cd dsh-video-forge
+git clone https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git
+cd dsh-storyboard-forge
 npm install          # 拉取宿主 peer 类型与 tsdown，无需 DSH 源码
 npm run build
 node scripts/qa-mock.mjs        # 4 个镜头、1080p，端到端零密钥
@@ -127,19 +127,19 @@ node remotion/scripts/render.mjs <planPath> out/clip.mp4
 ### 第 2 步 —— 装进 DeepSeek Harness
 
 ```bash
-git clone https://github.com/jlnkx5200-beep/dsh-video-forge.git \
-  <WORKSPACE>/plugins/dsh-video-forge
-cd <WORKSPACE>/plugins/dsh-video-forge
+git clone https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git \
+  <WORKSPACE>/plugins/dsh-storyboard-forge
+cd <WORKSPACE>/plugins/dsh-storyboard-forge
 npm install && npm run build
 ```
 
 然后在一个装了插件注入器的 DSH 会话里：
 
 ```text
-dev_inject_plugin({ dir: '<WORKSPACE>/plugins/dsh-video-forge' })
+dev_inject_plugin({ dir: '<WORKSPACE>/plugins/dsh-storyboard-forge' })
 ```
 
-或者把 `@dsh-external/dsh-video-forge` 加进 profile 的 `bundles` 列表并重启 DSH。控制台会以
+或者把 `dsh-storyboard-forge` 加进 profile 的 `bundles` 列表并重启 DSH。控制台会以
 **Video Forge** 面板出现，四个标签：编排 / 作业 / 方案 / 设置。
 
 > 宿主类型默认取自已发布的 `@deepseek-ai/*` 包。若想让构建改用你自己的 DSH 源码树，设置
@@ -238,7 +238,7 @@ CI 在 `ubuntu-latest` 上零密钥、零 GPU 跑通上面无需密钥的部分�
 
 ## 许可证
 
-[MIT](LICENSE) © dsh-video-forge contributors。
+[MIT](LICENSE) © dsh-storyboard-forge contributors。
 
 随附依赖各自保留其许可证：Remotion（部分用途需商业授权，见
 [remotion.dev/license](https://www.remotion.dev/license)）、Three.js（MIT）、React（MIT）、

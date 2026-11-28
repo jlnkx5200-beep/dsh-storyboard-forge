@@ -1,6 +1,6 @@
 # 视觉质量标准与渲染规范（硬性）
 
-> 适用范围：`plugins/dsh-video-forge` 的全部渲染侧代码（`remotion/src/**`）、后端编排（`src/**`）、
+> 适用范围：`plugins/dsh-storyboard-forge` 的全部渲染侧代码（`remotion/src/**`）、后端编排（`src/**`）、
 > ComfyUI 工作流（`workflows/**`）与自定义节点（`comfyui-nodes/**`）。
 > 本文是**门禁文档**：与 `docs/visual-quality-standard.md` 冲突的实现一律视为 bug，不是"风格选择"。
 > 执行脚本：`node scripts/check-quality.mjs`（静态门禁）+ `Visual QA Loop`（动态门禁，必须人工看图）。

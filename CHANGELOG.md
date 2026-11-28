@@ -97,4 +97,4 @@ Found and fixed while rendering the 15-second README hero film (`墨卷山河 ·
   `production` mode; the bundled fallback is `draft` only.
 - 25 fps previs / editorial export is not implemented yet.
 
-[0.1.0]: https://github.com/jlnkx5200-beep/dsh-video-forge/releases/tag/v0.1.0
+[0.1.0]: https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/tag/v0.1.0

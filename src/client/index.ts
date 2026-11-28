@@ -364,7 +364,7 @@ export function apply(ctx: any): void {
   ctx.effect(
     () => ctx.slots.inject('conversation.view', () => ctx.slots.register({
       name: 'conversation.view',
-      id: '@dsh-external/dsh-video-forge',
+      id: 'dsh-storyboard-forge',
       order: 36,
       label: () => 'Video Forge',
     }, VideoForgePanel)),

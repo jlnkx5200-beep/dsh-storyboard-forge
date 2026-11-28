@@ -28,7 +28,7 @@ import { lossless } from './core/json.js'
 import { hashSeed } from './core/png.js'
 import { parseStoryboardTable } from './bridge/compiler.js'
 
-export const name = '@dsh-external/dsh-video-forge'
+export const name = 'dsh-storyboard-forge'
 
 /** 需要 tools（注册工具）与 webServer（面板路由）。 */
 export const inject = ['tools', 'webServer']
@@ -255,7 +255,7 @@ export function apply(ctx: Context & { webServer: { register(route: unknown): ()
     async execute() {
       return lossless(await runtime.status()) as never
     },
-  })), '@dsh-external/dsh-video-forge: status tool')
+  })), 'dsh-storyboard-forge: status tool')
 
   // ── 工具 2：跑一次生产（storyboard → RenderPlan） ──────────────────────
   ctx.effect(() => ctx.tools.register(defineTool({
@@ -325,7 +325,7 @@ export function apply(ctx: Context & { webServer: { register(route: unknown): ()
       })
       return lossless({ ok: job.status === 'done', job: statusOf(job) }) as never
     },
-  })), '@dsh-external/dsh-video-forge: produce tool')
+  })), 'dsh-storyboard-forge: produce tool')
 
   // ── 工具 3：直接跑一段 ComfyUI workflow ────────────────────────────────
   ctx.effect(() => ctx.tools.register(defineTool({
@@ -374,7 +374,7 @@ export function apply(ctx: Context & { webServer: { register(route: unknown): ()
       }, ctxLike as never)
       return lossless({ ok: result.ok, artifacts: result.artifacts.map(a => ({ path: a.path, url: a.url })), error: result.error }) as never
     },
-  })), '@dsh-external/dsh-video-forge: comfy run tool')
+  })), 'dsh-storyboard-forge: comfy run tool')
 
   /**
    * 桥接端点用的同步执行器：与工具里那份 RunContext 同构，
@@ -789,7 +789,7 @@ export function apply(ctx: Context & { webServer: { register(route: unknown): ()
     },
   }
 
-  ctx.effect(() => ctx.webServer.register(route), '@dsh-external/dsh-video-forge: api routes')
+  ctx.effect(() => ctx.webServer.register(route), 'dsh-storyboard-forge: api routes')
 
   // 首次启动把默认 workflowDir 落到配置可见处（不写文件，只打日志）
   try {

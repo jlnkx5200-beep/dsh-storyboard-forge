@@ -1,8 +1,7 @@
 {
-  "name": "@dsh-external/dsh-video-forge",
+  "name": "dsh-storyboard-forge",
   "version": "0.1.0",
-  "description": "Style-agnostic AI video pipeline for DeepSeek Harness: Seedream stills → ComfyUI post-processing → MiniMax H3 / Sand.ai MAGI-2 video → Three.js stage → Remotion frame-exact render.",
-  "private": true,
+  "description": "Storyboard-to-film pipeline for DeepSeek Harness: Seedream stills, ComfyUI depth/matte, MiniMax H3 or Sand.ai MAGI-2 shots and a Three.js stage compiled into one render plan, rendered frame-exactly by Remotion.",
   "type": "module",
   "main": "./lib/index.js",
   "types": "./lib/types/index.d.ts",
@@ -18,8 +17,9 @@
     "deepseek-harness",
     "dsh-plugin",
     "ai-video",
-    "generative-video",
     "storyboard",
+    "video-pipeline",
+    "generative-video",
     "remotion",
     "three.js",
     "seedream",
@@ -31,11 +31,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jlnkx5200-beep/dsh-video-forge.git"
+    "url": "git+https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git"
   },
-  "homepage": "https://github.com/jlnkx5200-beep/dsh-video-forge#readme",
+  "homepage": "https://github.com/jlnkx5200-beep/dsh-storyboard-forge#readme",
   "bugs": {
-    "url": "https://github.com/jlnkx5200-beep/dsh-video-forge/issues"
+    "url": "https://github.com/jlnkx5200-beep/dsh-storyboard-forge/issues"
   },
   "engines": {
     "node": ">=22"

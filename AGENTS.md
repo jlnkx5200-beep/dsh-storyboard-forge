@@ -1,4 +1,4 @@
-# AGENTS.md —— dsh-video-forge 工作区约定（硬性）
+# AGENTS.md —— dsh-storyboard-forge 工作区约定（硬性）
 
 本文件面向在此仓库工作的所有 agent／协作者。**与代码冲突时以本文件与 `docs/visual-quality-standard.md` 为准**。
 
@@ -9,7 +9,7 @@
    ```bash
    bash scripts/build.sh
    # 然后二选一：
-   #   a) dev_uninject_plugin({match:'dsh-video-forge'}) + dev_inject_plugin({dir:'<WORKSPACE>/plugins/dsh-video-forge'})
+   #   a) dev_uninject_plugin({match:'dsh-storyboard-forge'}) + dev_inject_plugin({dir:'<WORKSPACE>/plugins/dsh-storyboard-forge'})
    #   b) 请用户手动重启 DSH
    ```
 2. **禁止硬编码任何 API Key / Endpoint / 令牌**。密钥只能来自：

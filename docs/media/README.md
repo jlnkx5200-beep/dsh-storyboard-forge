@@ -11,7 +11,7 @@ Every image the README references comes from one real render — the 15-second f
 The 1080p film itself is **not** committed. It ships as a Release asset:
 
 ```
-https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4
+https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4
 ```
 
 Both the hero WebP and the poster link there, because GitHub's Markdown sanitizer strips

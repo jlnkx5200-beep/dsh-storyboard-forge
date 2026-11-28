@@ -5,20 +5,20 @@
 [English](README.md) | [简体中文](README.zh-CN.md)
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-3DA639.svg)](LICENSE)
-[![CI](https://img.shields.io/github/actions/workflow/status/jlnkx5200-beep/dsh-video-forge/ci.yml?branch=main&label=ci)](../../actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/jlnkx5200-beep/dsh-storyboard-forge/ci.yml?branch=main&label=ci)](../../actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/tests-41%20%2B%2050-2ea043.svg)](#engineering-gates)
 [![Remotion](https://img.shields.io/badge/renderer-Remotion%204.0-0B84F3.svg)](https://www.remotion.dev/)
 [![Three.js](https://img.shields.io/badge/stage-Three.js%200.180-000000.svg)](https://threejs.org/)
 [![DSH Plugin](https://img.shields.io/badge/DeepSeek%20Harness-plugin-4D6BFE.svg)](docs/architecture.md)
 
-[![墨卷山河 · Ink Scroll — a 15-second film rendered end-to-end by Video Forge](docs/media/hero-oriental-ink.webp)](https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4)
+[![墨卷山河 · Ink Scroll — a 15-second film rendered end-to-end by Video Forge](docs/media/hero-oriental-ink.webp)](https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4)
 
 <p align="center">
-  <a href="https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><img src="docs/media/hero-oriental-ink-poster.png" width="880" alt="墨卷山河 — a 15-second oriental-ink opening film" /></a>
+  <a href="https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><img src="docs/media/hero-oriental-ink-poster.png" width="880" alt="墨卷山河 — a 15-second oriental-ink opening film" /></a>
   <br /><sub><b>墨卷山河 · Ink Scroll</b> — 15 s · 1920×1080 · 30 fps.
   Three shots, one storyboard, <b>&lt; ¥5 of API spend</b>: Seedream stills on real ComfyUI depth maps,
   one MiniMax H3 2K repaint, three deterministic Three.js camera moves.
-  <a href="https://github.com/jlnkx5200-beep/dsh-video-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><b>▶ Watch the 1080p cut</b></a> ·
+  <a href="https://github.com/jlnkx5200-beep/dsh-storyboard-forge/releases/download/v0.1.0/hero-oriental-ink-15s.mp4"><b>▶ Watch the 1080p cut</b></a> ·
   <a href="docs/media/hero-oriental-ink-poster.png">poster</a></sub>
 </p>
 
@@ -117,8 +117,8 @@ No API key, no GPU, no ComfyUI. The mock provider exercises compile → schedule
 `RenderPlan` → render.
 
 ```bash
-git clone https://github.com/jlnkx5200-beep/dsh-video-forge.git
-cd dsh-video-forge
+git clone https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git
+cd dsh-storyboard-forge
 npm install          # pulls host peer types + tsdown, no DSH checkout needed
 npm run build
 node scripts/qa-mock.mjs        # 4 shots, 1080p, keyless end to end
@@ -138,19 +138,19 @@ node remotion/scripts/render.mjs <planPath> out/clip.mp4
 ### Step 2 — Install the plugin into DeepSeek Harness
 
 ```bash
-git clone https://github.com/jlnkx5200-beep/dsh-video-forge.git \
-  <WORKSPACE>/plugins/dsh-video-forge
-cd <WORKSPACE>/plugins/dsh-video-forge
+git clone https://github.com/jlnkx5200-beep/dsh-storyboard-forge.git \
+  <WORKSPACE>/plugins/dsh-storyboard-forge
+cd <WORKSPACE>/plugins/dsh-storyboard-forge
 npm install && npm run build
 ```
 
 Then, in a DSH session that has the plugin injector:
 
 ```text
-dev_inject_plugin({ dir: '<WORKSPACE>/plugins/dsh-video-forge' })
+dev_inject_plugin({ dir: '<WORKSPACE>/plugins/dsh-storyboard-forge' })
 ```
 
-Alternatively add `@dsh-external/dsh-video-forge` to your profile's `bundles` list and restart
+Alternatively add `dsh-storyboard-forge` to your profile's `bundles` list and restart
 DSH. The console appears as a **Video Forge** panel with four tabs: Compose / Jobs / Plans /
 Settings.
 
@@ -256,7 +256,7 @@ Honest, in rough priority order:
 
 ## License
 
-[MIT](LICENSE) © dsh-video-forge contributors.
+[MIT](LICENSE) © dsh-storyboard-forge contributors.
 
 Bundled dependencies keep their own licenses: Remotion (company license required for some
 uses — check [remotion.dev/license](https://www.remotion.dev/license)), Three.js (MIT),
