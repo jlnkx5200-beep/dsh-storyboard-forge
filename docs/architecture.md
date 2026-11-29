@@ -118,9 +118,10 @@ and a loopback-only HTTP API under `/api/dsh-video-forge`:
 
 ## 7. ComfyUI bridge
 
-Eight custom nodes ship in `comfyui-nodes/dsh-video-assets`. They cover depth, normals,
-alpha matte, seamless tiling, asset inspection, template injection, an HTTP callback to the
-host, and workflow manifests. Tensor nodes degrade explicitly: without numpy/torch the
+Eleven custom nodes ship in `comfyui-nodes/dsh-video-assets`. They cover depth, normals,
+alpha matte, seamless tiling, asset inspection, depth refinement, layer splitting, a real
+depth model (Depth Anything 2), template injection, an HTTP callback to the host, and
+workflow manifests. Tensor nodes degrade explicitly: without numpy/torch the
 package still imports, and execution raises a readable error instead of silently faking a
 result.
 
@@ -144,7 +145,7 @@ credentials, machine paths and > 5 MB blobs.
 ```
 src/                 host side: bridge, core (providers/scheduler/cache/runtime), client UI
 remotion/            renderer: engine primitives, presets, plan parser, render scripts
-comfyui-nodes/       eight ComfyUI nodes + their Python tests
+comfyui-nodes/       eleven ComfyUI nodes + their Python tests
 scripts/             build, gates, mock end-to-end, key entry
 fixtures/            render-plan example + golden frame baselines
 docs/                architecture, visual quality standard, visual QA log, media

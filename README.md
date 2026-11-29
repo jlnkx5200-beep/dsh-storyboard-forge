@@ -73,8 +73,9 @@ instead of in ffmpeg.
   `sha256(provider + model + prompt + params)`; retries and re-renders are free.
 - **Explicit degradation** — `production` mode refuses fake depth or fake mattes instead of
   quietly shipping a worse frame; `draft` mode is where cheap approximations are allowed.
-- **ComfyUI custom nodes** — eight nodes for depth, normals, matting, tiling, inspection,
-  template injection, host callbacks and workflow manifests.
+- **ComfyUI custom nodes** — eleven nodes for depth, normals, matting, tiling, inspection,
+  depth refinement, layer splitting, a real depth model (DA2), template injection, host
+  callbacks and workflow manifests.
 
 ---
 

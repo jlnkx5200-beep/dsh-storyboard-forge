@@ -30,7 +30,7 @@ First public release: a style-agnostic AI video pipeline for DeepSeek Harness.
   concurrency pools, and every produced asset is content-addressed by SHA-256, so
   re-renders and retries are free.
 - **A real plugin, not a script.** Three Agent tools, a loopback-only HTTP control plane,
-  a four-tab console (Compose / Jobs / Plans / Settings) and eight ComfyUI custom nodes.
+  a four-tab console (Compose / Jobs / Plans / Settings) and eleven ComfyUI custom nodes.
 
 ### Added
 
